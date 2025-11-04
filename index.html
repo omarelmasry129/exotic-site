@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exotic - سوق قطع الغيار</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Exotic - سوق قطع غيار السكوترات والموتوسيكلات</h1>
+        <div class="language-switch">
+            <button onclick="setLanguage('ar')">العربية</button>
+            <button onclick="setLanguage('en')">English</button>
+        </div>
+    </header>
+
+    <main>
+        <h2>اختر نوع السكوتر أو الموتوسيكل</h2>
+        <div class="brands">
+            <button onclick="openBrand('sym')"><img src="logos/sym.png" alt="SYM Logo"> SYM</button>
+            <button onclick="openBrand('hogan')"><img src="logos/hogan.png" alt="Hogan Logo"> Hogan</button>
+            <button onclick="openBrand('bajaj')"><img src="logos/bajaj.png" alt="Bajaj Logo"> Bajaj</button>
+            <button onclick="openBrand('ky')"><img src="logos/ky.png" alt="KYMCO Logo"> Kymco</button>
+            <button onclick="openBrand('figuri')"><img src="logos/figuri.png" alt="Figuri Logo"> Figuri</button>
+            <button onclick="openBrand('benelli')"><img src="logos/benelli.png" alt="Benelli Logo"> Benelli</button>
+            <button onclick="openBrand('dayun')"><img src="logos/dayun.png" alt="Dayun Logo"> Dayun</button>
+        </div>
+    </main>
+
+    <footer>
+        <h3>للتواصل</h3>
+        <p>📞 01127313795</p>
+        <p>📞 01144683243</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
